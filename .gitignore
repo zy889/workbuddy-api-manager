@@ -1,0 +1,17 @@
+# 敏感配置：这些文件含明文 API Key，绝对不能提交
+api-manager.json
+models.json
+api-manager.pid
+.env
+
+# Windows / 系统垃圾
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+
+# 运行时生成的备份和临时文件
+*.bak
+*.bak.*
+*.tmp
+node_modules/
