@@ -74,4 +74,4 @@ MIT · 随便用，别拿去干坏事就行
 
 ## 鸣谢
 
-感谢 [LINUX DO](https://linux.do) 社区的友链与分享氛围，这个项目也是在社区交流中不断完善的。
+感谢 [LINUX DO](https://linux.do) 社区大佬们的热情与分享。
